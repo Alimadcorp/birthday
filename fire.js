@@ -124,6 +124,7 @@ async function load () {
     const tmrw = list.filter(u => u.days === 1)
     const week = list.filter(u => u.days >= 2 && u.days <= 7)
 
+    $('group-c').innerHTML = data.total;
     $('today-list').innerHTML = today.length
       ? today.map(u => card(u, 'Today')).join('')
       : '<div class="empty">None today</div>'

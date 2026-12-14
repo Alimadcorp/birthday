@@ -429,8 +429,8 @@
 
     <div id="app">
         <div class="top-bar">
-            <span class="group-pill" id="group-tag">public</span>
-            <button class="ghost-btn" id="switch-btn">Switch Group</button>
+            <span class="group-pill"><span id="group-tag">public</span> (<span id="group-c">0</span>)</span>
+            <button class="ghost-btn" id="switch-btn">switch Group</button>
         </div>
         <h1 class="app-title">birthdaymad</h1>
 
@@ -443,43 +443,43 @@
 
         <div id="preview-box"></div>
 
-        <h2>Today</h2>
+        <h2>today</h2>
         <div id="today-list"></div>
 
-        <h2>Tomorrow</h2>
+        <h2>tomorrow</h2>
         <div id="tomorrow-list"></div>
 
-        <h2>Next 7 Days</h2>
+        <h2>next 7 days</h2>
         <div id="week-list"></div>
 
         <div id="ad-box"></div>
-        <button id="fab">+ Add Birthday</button>
+        <button id="fab">+ add birthday</button>
     </div>
 
     <div class="modal" id="add-modal">
         <form class="sheet" id="add-form">
-            <h2>Add Your Birthday</h2>
-            <label>Name *<input id="f-name" placeholder="e.g. Akram Chauhdary" maxlength="40" required></label>
-            <label>Nickname<input id="f-last" placeholder="e.g. Ghug" maxlength="40"></label>
-            <label>Birthday *<input type="date" id="f-date" required></label>
-            <label>Short Bio *<textarea id="f-bio" placeholder="A quick line about you" maxlength="200"
+            <h2>add your birthday</h2>
+            <label>name *<input id="f-name" placeholder="e.g. Akram Chauhdary" maxlength="40" required></label>
+            <label>nickname<input id="f-last" placeholder="e.g. Ghug" maxlength="40"></label>
+            <label>birthday *<input type="date" id="f-date" required></label>
+            <label>short bio *<textarea id="f-bio" placeholder="A quick line about you" maxlength="200"
                     required></textarea></label>
-            <label>Avatar<input type="file" id="f-img" accept="image/*"></label>
+            <label>avatar<input type="file" id="f-img" accept="image/*"></label>
             <details>
-                <summary>Who can see this?</summary>
+                <summary>who can see this?</summary>
                 only le people in this group can see your birthday when it comes up within 7 days.
             </details>
             <div class="row-btns">
-                <button type="button" class="btn-danger" id="cancel-btn">Cancel</button>
-                <button type="submit" id="save-btn">Save</button>
+                <button type="button" class="btn-danger" id="cancel-btn">cancel</button>
+                <button type="submit" id="save-btn">save</button>
             </div>
         </form>
     </div>
 
     <div id="crop-modal">
         <div id="crop-head">
-            <button type="button" class="btn-danger" id="crop-no">Cancel</button>
-            <button type="button" id="crop-ok">Crop</button>
+            <button type="button" class="btn-danger" id="crop-no">cancel</button>
+            <button type="button" id="crop-ok">crop</button>
         </div>
         <div class="crop-wrap"><img id="crop-img" alt=""></div>
     </div>
