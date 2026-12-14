@@ -1,1 +1,375 @@
-const _0x2b52d1=_0x12ba;(function(_0x1aaa25,_0x3f09ce){const _0x42c2d3=_0x12ba,_0x4ee35a=_0x1aaa25();while(!![]){try{const _0x349c4a=parseInt(_0x42c2d3(0x191))/(-0x241+-0x1609*-0x1+-0x13c7)+-parseInt(_0x42c2d3(0x1c7))/(0xca1+0x569*-0x1+-0x736)*(-parseInt(_0x42c2d3(0x199))/(-0x19bd+-0x1f8e+0x3d2*0xf))+-parseInt(_0x42c2d3(0x181))/(0xd*0xf0+0x1*0x133f+-0xa79*0x3)*(-parseInt(_0x42c2d3(0x18b))/(-0x25e+0xb*0x1c1+-0x10e8))+parseInt(_0x42c2d3(0x1a7))/(-0x217e*-0x1+0x8c7+-0x2a3f)*(-parseInt(_0x42c2d3(0x1ca))/(-0x89d+0x94*0x35+-0x80*0x2c))+-parseInt(_0x42c2d3(0x1f8))/(0x147*-0x1d+0x1ba7*-0x1+0x40ba)+parseInt(_0x42c2d3(0x1be))/(-0x2*0x848+-0x1422+0x24bb)+-parseInt(_0x42c2d3(0x1d2))/(-0x111a+-0x24e7+0x360b);if(_0x349c4a===_0x3f09ce)break;else _0x4ee35a['push'](_0x4ee35a['shift']());}catch(_0x43e2bc){_0x4ee35a['push'](_0x4ee35a['shift']());}}}(_0x40b1,0x12e1d6*-0x1+0x909*-0x1e9+0x303f9a));import{initializeApp as _0xa335f5}from'https://www.gstatic.com/firebasejs/11.3.0/firebase-app.js';function _0x40b1(){const _0x5d6042=['rVBuD','RTuEo','SHBxd','sXFYm','BpmiA','10.appspot','TtsIV','September','cxRkh','getElement','75rZVuiviw','password','Canvas','1497360SYzSiM','uZUUP','eADnS','YPcOq','ETywD','rSLHA','error','mobxX','62584cd511','6854:web:1','getItem','display','FgiVN','hpQnE','w</h2><p>T','processedH','ault','irthdays','DOMContent','move','ihVOo','-card\x22><im','file\x20Image','<h2>Previe','cPXFh','EtyWd','6263454968','lendar-522','Cecpo','password-s','slice','29f12a9c03','hdays\x20on\x20','savedAd','hdays','URL','omYZW','JKQIm','November','Gsdeq','orm','toDataURL','cpuLI','led:','txFIH','eapp.com','bMEfQ','ay-btn','<h3>','bio','qxcUi','ays','his\x20is\x20wha','MZcwP','QXqzt','<div\x20class','today-birt','August','yHTDj','height','submit-cro','now','setDragMod','1:62634549','TjmWg','29ef2ddb28','#fff','m/1/upload','image/jpeg','setDate','May','yUBQd','flex','ById','getCropped','stener','files','cropper-im','JgaAl','EhTbK','RKtbv','password-f','LeOIS','February','opup','querySelec','add-birthd','reverse','p-btn','get','NYmdU','April','.\x20Try\x20uplo','UZmmh','rNGQl','innerHTML','dal','none','.loading','June','</p></div>','ysMNS','IfJOc','DcRMp','cgYDh','gcHBx','March','containerD','cropper-mo','ed\x20fields!','nYaRu','https://ap','birthday','today','replace','src','</strong><','10.firebas','...','ss=\x22bdate\x22','acYDl','AIzaSyAKEp','html','search','image','LGLoS','location','=\x22birthday','exwRA','behXY','i.imgbb.co','POST','pre-birthd','fTDvf','our\x20birthd','lastFetche','split','public','GfNJy','hPdpO','ng>','\x20like\x20on\x20y','password-i','EPWIs','FNVzU','onload','tomorrow-b','father-nam','l\x20out\x20all\x20','07969ad0ac','JMJXd','tor','age','\x22\x20alt=\x22Pro','hqBrC','December','Lzwsf','getDate','VPPLj','NnYnW','CMANM','8faNKkHTJa','wPhAy','toISOStrin','toLowerCas','kXWAi','Loaded','No\x20ad\x20avai','cJSmT','change','</h3>','RGWup','.com','-btn','IhzMU','152krjtvD','July','rdlce','success','style','XjTXw','</p><p\x20cla','BRUez','itting\x20bir','json','193585VNKqZO','</p>','ading\x20one!','KAnbw','forEach','Birthday\x20s','291231tJbrXu','main-conte','result','lable.','bkWXh','OENtG','close-popu','4e4a7ee','321ynHNgf','January','creen','OeDQv','/p><p>','vNWAf','rBiJQ','Please\x20fil','ilSml','append','OFaok','Loading\x20ad','submit','g\x20src=\x22','3104628XOrqSf','Please\x20upl','Z1lvxHr6s','addEventLi','preventDef','<p>No\x20birt','readAsData','join','nput','kUuMS','tRRZB','aApZV','click','map','setItem','birthdayca','destroy','ata','ILPtS','tfFIF','width','exists','block','2111292Odtvoo','cropBoxDat','name','oJiAr','value','sFmVK','\x22><p><stro','hzfEm','age!','28354itFEmv','DPbUk','JCnqZ','7CrMKhm','uTsAQ','tml','ad-contain','innerText','hBpCw','referrer','ay</p>','20159050ppsOhm','XyoFE','rszGT','d\x20may\x20look','October','Error\x20subm','chPjU','birthday-p','ubmitted!','data','thday:','url','the\x20requir','trim','Upload\x20fai','t\x20your\x20car','min','birthday-f','target','oad\x20one\x20im','YLeBu','CLROb','skuGz','close-crop','?key=0035f'];_0x40b1=function(){return _0x5d6042;};return _0x40b1();}import{getFirestore as _0x1bc994,doc as _0xb432f,setDoc as _0x23197c,getDoc as _0x3913ee,updateDoc as _0x2969be,arrayUnion as _0x1b8817,onSnapshot as _0x9981cb}from'https://www.gstatic.com/firebasejs/11.3.0/firebase-firestore.js';let firebaseConfig={'apiKey':_0x2b52d1(0x14b)+_0x2b52d1(0x173)+_0x2b52d1(0x1f5)+_0x2b52d1(0x1a9),'authDomain':_0x2b52d1(0x1b6)+_0x2b52d1(0xed)+_0x2b52d1(0x147)+_0x2b52d1(0xff),'projectId':_0x2b52d1(0x1b6)+_0x2b52d1(0xed)+'10','storageBucket':_0x2b52d1(0x1b6)+_0x2b52d1(0xed)+_0x2b52d1(0x1f0)+_0x2b52d1(0x17e),'messagingSenderId':_0x2b52d1(0xec)+'54','appId':_0x2b52d1(0x111)+_0x2b52d1(0x201)+_0x2b52d1(0x167)+_0x2b52d1(0xf1)+'7'},app=_0xa335f5(firebaseConfig),db=_0x1bc994(app),currentCollection=_0x2b52d1(0x15b),cropper,cropResult='';function formatDate2str(_0x4d5f8e){const _0x489544=_0x2b52d1,_0x32235f={'JKQIm':function(_0xca761a,_0x3820f8){return _0xca761a>=_0x3820f8;},'BpmiA':function(_0x4bf747,_0x503965){return _0x4bf747<=_0x503965;},'YPcOq':function(_0x34202c,_0x151d14){return _0x34202c%_0x151d14;},'CMANM':_0x489544(0x19a),'ILPtS':_0x489544(0x125),'IhzMU':_0x489544(0x13c),'oJiAr':_0x489544(0x12d),'EtyWd':_0x489544(0x118),'EhTbK':_0x489544(0x135),'OeDQv':_0x489544(0x182),'OFaok':_0x489544(0x10b),'FNVzU':_0x489544(0x1f2),'cgYDh':_0x489544(0x1d6),'NnYnW':_0x489544(0xf8),'hBpCw':_0x489544(0x16d),'TtsIV':function(_0x8a5678,_0x1870cc){return _0x8a5678-_0x1870cc;}};let [_0x365650,_0x24f434,_0x18fc28]=_0x4d5f8e[_0x489544(0x15a)]('-')[_0x489544(0x1b4)](Number);return''+_0x365650+(_0x5880a7=>{const _0x482e6f=_0x489544;if(_0x32235f[_0x482e6f(0xf7)](_0x5880a7,0x15*0x1da+-0x142e+-0x12a9)&&_0x32235f[_0x482e6f(0x1ef)](_0x5880a7,0x7fb+-0x22cc+-0x13*-0x16a))return'th';switch(_0x32235f[_0x482e6f(0x1fb)](_0x5880a7,-0x1602+-0x1*0x24d2+0xbc6*0x5)){case 0x1*-0x10de+-0x20c*-0x4+-0x3*-0x2e5:return'st';case-0x1a48+-0x5d*0x5d+0x49f*0xd:return'nd';case 0x7*-0xc5+0x17de+-0x1278:return'rd';default:return'th';}})(_0x365650)+'\x20'+[_0x32235f[_0x489544(0x172)],_0x32235f[_0x489544(0x1b9)],_0x32235f[_0x489544(0x180)],_0x32235f[_0x489544(0x1c1)],_0x32235f[_0x489544(0xeb)],_0x32235f[_0x489544(0x121)],_0x32235f[_0x489544(0x19c)],_0x32235f[_0x489544(0x1a3)],_0x32235f[_0x489544(0x162)],_0x32235f[_0x489544(0x13a)],_0x32235f[_0x489544(0x171)],_0x32235f[_0x489544(0x1cf)]][_0x32235f[_0x489544(0x1f1)](_0x24f434,-0x98b*0x3+0x24d0+-0x3*0x2ba)]+',\x20'+_0x18fc28;}document[_0x2b52d1(0x1aa)+_0x2b52d1(0x11d)](_0x2b52d1(0xe4)+_0x2b52d1(0x178),()=>{const _0x1c3dab=_0x2b52d1,_0x112fda={'skuGz':_0x1c3dab(0x160)+_0x1c3dab(0x1af),'hPdpO':function(_0x1c93e6,_0x4ca0b2){return _0x1c93e6!=_0x4ca0b2;},'JCnqZ':_0x1c3dab(0x15b),'MZcwP':_0x1c3dab(0xef)+_0x1c3dab(0x19b),'Gsdeq':_0x1c3dab(0x133),'NYmdU':_0x1c3dab(0x192)+'nt','JgaAl':_0x1c3dab(0x1bd),'EPWIs':function(_0x1f834a){return _0x1f834a();},'tRRZB':_0x1c3dab(0x1d0),'tfFIF':_0x1c3dab(0x1f6),'mobxX':_0x1c3dab(0x123)+_0x1c3dab(0xfa),'VPPLj':_0x1c3dab(0x1a5),'KAnbw':_0x1c3dab(0x1e3)+_0x1c3dab(0xfa),'txFIH':_0x1c3dab(0x128)+_0x1c3dab(0x101),'rVBuD':_0x1c3dab(0x1b3),'cJSmT':_0x1c3dab(0x197)+'p'};let _0x9924f4=new URLSearchParams(window[_0x1c3dab(0x150)][_0x1c3dab(0x14d)]),_0x50403a=_0x9924f4[_0x1c3dab(0x12b)](_0x112fda[_0x1c3dab(0x1b1)]);_0x50403a||(_0x50403a=_0x9924f4[_0x1c3dab(0x12b)](_0x112fda[_0x1c3dab(0x1ba)])),document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x112fda[_0x1c3dab(0x1e8)])[_0x1c3dab(0x1c2)]=_0x50403a,document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x112fda[_0x1c3dab(0x1ff)])[_0x1c3dab(0x1aa)+_0x1c3dab(0x11d)](_0x112fda[_0x1c3dab(0x170)],_0x4aca20=>{const _0x20a7c0=_0x1c3dab;_0x4aca20[_0x20a7c0(0x1ab)+_0x20a7c0(0x208)]();let _0x4028e1=document[_0x20a7c0(0x1f4)+_0x20a7c0(0x11b)](_0x112fda[_0x20a7c0(0x1e8)])[_0x20a7c0(0x1c2)][_0x20a7c0(0x1df)]();currentCollection=_0x112fda[_0x20a7c0(0x15d)]('',_0x4028e1)?_0x4028e1[_0x20a7c0(0x176)+'e']():_0x112fda[_0x20a7c0(0x1c9)],document[_0x20a7c0(0x1f4)+_0x20a7c0(0x11b)](_0x112fda[_0x20a7c0(0x107)])[_0x20a7c0(0x185)][_0x20a7c0(0x203)]=_0x112fda[_0x20a7c0(0xf9)],document[_0x20a7c0(0x1f4)+_0x20a7c0(0x11b)](_0x112fda[_0x20a7c0(0x12c)])[_0x20a7c0(0x185)][_0x20a7c0(0x203)]=_0x112fda[_0x20a7c0(0x120)],_0x112fda[_0x20a7c0(0x161)](loadBirthdays);}),document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x112fda[_0x1c3dab(0x18e)])[_0x1c3dab(0x1aa)+_0x1c3dab(0x11d)](_0x112fda[_0x1c3dab(0x170)],submitBirthday),document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x112fda[_0x1c3dab(0xfe)])[_0x1c3dab(0x1aa)+_0x1c3dab(0x11d)](_0x112fda[_0x1c3dab(0x1eb)],()=>document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x1c3dab(0x1d9)+_0x1c3dab(0x126))[_0x1c3dab(0x185)][_0x1c3dab(0x203)]=_0x1c3dab(0x11a)),document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x112fda[_0x1c3dab(0x17a)])[_0x1c3dab(0x1aa)+_0x1c3dab(0x11d)](_0x112fda[_0x1c3dab(0x1eb)],()=>document[_0x1c3dab(0x1f4)+_0x1c3dab(0x11b)](_0x1c3dab(0x1d9)+_0x1c3dab(0x126))[_0x1c3dab(0x185)][_0x1c3dab(0x203)]=_0x1c3dab(0x133));});let cropcomplete=!(0x14b*-0x5+0xc31*-0x1+0x12a9),modal=document[_0x2b52d1(0x1f4)+_0x2b52d1(0x11b)](_0x2b52d1(0x13e)+_0x2b52d1(0x132)),loading=document[_0x2b52d1(0x127)+_0x2b52d1(0x169)](_0x2b52d1(0x134));async function uploadToImgBB(_0xc80531){const _0x1f18bb=_0x2b52d1,_0x5844e8={'RGWup':_0x1f18bb(0x14e),'FgiVN':function(_0x3a2b36,_0x1b7f29,_0x33b67f){return _0x3a2b36(_0x1b7f29,_0x33b67f);},'LeOIS':_0x1f18bb(0x141)+_0x1f18bb(0x154)+_0x1f18bb(0x115)+_0x1f18bb(0x1ea)+_0x1f18bb(0x113)+_0x1f18bb(0x200)+_0x1f18bb(0x198),'uZUUP':_0x1f18bb(0x155),'LGLoS':_0x1f18bb(0x1e0)+_0x1f18bb(0xfd)};let _0x44a080=new FormData();_0x44a080[_0x1f18bb(0x1a2)](_0x5844e8[_0x1f18bb(0x17d)],_0xc80531[_0x1f18bb(0x15a)](',')[-0x1*0x1001+0x737*0x1+0x8cb]);try{let _0x1e9876=await _0x5844e8[_0x1f18bb(0x204)](fetch,_0x5844e8[_0x1f18bb(0x124)],{'method':_0x5844e8[_0x1f18bb(0x1f9)],'body':_0x44a080}),_0x29e5a7=await _0x1e9876[_0x1f18bb(0x18a)]();return _0x29e5a7[_0x1f18bb(0x184)]?_0x29e5a7[_0x1f18bb(0x1db)][_0x1f18bb(0x1dd)]:null;}catch(_0x4ddf0b){return console[_0x1f18bb(0x1fe)](_0x5844e8[_0x1f18bb(0x14f)],_0x4ddf0b),null;}}let timeout=async _0x51a8dc=>new Promise(_0x3d388a=>setTimeout(_0x3d388a,_0x51a8dc));async function waitCrop(){const _0x2054ba=_0x2b52d1,_0x35bf3e={'hzfEm':function(_0x42af84,_0x42a539){return _0x42af84===_0x42a539;},'wPhAy':function(_0x40750b,_0x3fdfa2){return _0x40750b(_0x3fdfa2);}};for(;_0x35bf3e[_0x2054ba(0x1c5)](!(-0x36*-0x2c+-0xd5f+0x418),cropcomplete);)await _0x35bf3e[_0x2054ba(0x174)](timeout,0x1*0xa99+0x21*0x83+-0x1b4a);cropcomplete=!(0x115e+-0x2*-0x232+-0x15c1);}async function submitBirthday(_0x5b67be){const _0x11eccc=_0x2b52d1,_0x563a0b={'rNGQl':_0x11eccc(0x1c0),'JMJXd':_0x11eccc(0x165)+'e','behXY':_0x11eccc(0x142),'uTsAQ':_0x11eccc(0x103),'Lzwsf':_0x11eccc(0x14e),'nYaRu':function(_0x3c724a,_0x3bd6fb){return _0x3c724a||_0x3bd6fb;},'rdlce':function(_0x31284b,_0x165f53){return _0x31284b(_0x165f53);},'vNWAf':_0x11eccc(0x1a0)+_0x11eccc(0x166)+_0x11eccc(0x1de)+_0x11eccc(0x13f),'fTDvf':function(_0x17193c,_0x13cc77){return _0x17193c(_0x13cc77);},'cxRkh':_0x11eccc(0x1a8)+_0x11eccc(0x1e5)+_0x11eccc(0x1c6),'ihVOo':function(_0x1ccda5,_0x1c99c8){return _0x1ccda5(_0x1c99c8);},'DPbUk':function(_0x5713b6,_0x30ea2f,_0xa6476b,_0x11b9b4){return _0x5713b6(_0x30ea2f,_0xa6476b,_0x11b9b4);},'rSLHA':_0x11eccc(0x156)+_0x11eccc(0x105),'CLROb':function(_0x11a686,_0x5b30b3){return _0x11a686+_0x5b30b3;},'kUuMS':_0x11eccc(0xe9)+_0x11eccc(0x206)+_0x11eccc(0x106)+_0x11eccc(0x1e1)+_0x11eccc(0x1d5)+_0x11eccc(0x15f)+_0x11eccc(0x158)+_0x11eccc(0x1d1),'sFmVK':_0x11eccc(0x1d9)+_0x11eccc(0x126),'hqBrC':_0x11eccc(0x133),'cpuLI':function(_0x9e4648,_0x35da2d,_0x5c518a){return _0x9e4648(_0x35da2d,_0x5c518a);},'sXFYm':function(_0x4bca68,_0x2d9beb){return _0x4bca68(_0x2d9beb);},'TjmWg':_0x11eccc(0x190)+_0x11eccc(0x1da),'QXqzt':function(_0xa051c){return _0xa051c();},'cPXFh':_0x11eccc(0x1d7)+_0x11eccc(0x189)+_0x11eccc(0x1dc)};_0x5b67be[_0x11eccc(0x1ab)+_0x11eccc(0x208)]();let _0x8c7df7=document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x130)])[_0x11eccc(0x1c2)][_0x11eccc(0x1df)](),_0x464ddb=document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x168)])[_0x11eccc(0x1c2)][_0x11eccc(0x1df)](),_0xe1192=document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x153)])[_0x11eccc(0x1c2)],_0x592965=document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x1cb)])[_0x11eccc(0x1c2)][_0x11eccc(0x1df)]();if(document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x16e)])[_0x11eccc(0x11e)][-0x8e0+-0x1862+0x81*0x42],_0x563a0b[_0x11eccc(0x140)](!_0x8c7df7,!_0xe1192)||!_0x592965){_0x563a0b[_0x11eccc(0x183)](alert,_0x563a0b[_0x11eccc(0x19e)]);return;}if(!cropResult){_0x563a0b[_0x11eccc(0x157)](alert,_0x563a0b[_0x11eccc(0x1f3)]);return;}let _0x5c66f1=await _0x563a0b[_0x11eccc(0xe6)](uploadToImgBB,cropResult),_0xbfe708=_0xe1192[_0x11eccc(0x15a)]('-')[_0x11eccc(0xf0)](0x2*0xc19+-0xd8*-0x6+0x1*-0x1d41)[_0x11eccc(0x129)]()[_0x11eccc(0x1ae)]('-'),_0x5b719c=_0x563a0b[_0x11eccc(0x183)](formatDate2str,_0xe1192[_0x11eccc(0x15a)]('-')[_0x11eccc(0x129)]()[_0x11eccc(0x1ae)]('-')),_0x3c951f=_0x563a0b[_0x11eccc(0x1c8)](_0xb432f,db,currentCollection,_0xbfe708),_0x1ef1f7=_0x11eccc(0x109)+_0x11eccc(0x151)+_0x11eccc(0xe7)+_0x11eccc(0x1a6)+_0x5c66f1+(_0x11eccc(0x16b)+_0x11eccc(0xe8)+_0x11eccc(0x1c4)+_0x11eccc(0x15e))+_0x8c7df7+'\x20'+_0x464ddb+(_0x11eccc(0x146)+_0x11eccc(0x19d))+_0x592965+(_0x11eccc(0x187)+_0x11eccc(0x149)+'>')+_0x5b719c+_0x11eccc(0x136);document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x1fd)])[_0x11eccc(0x131)]=_0x563a0b[_0x11eccc(0x1e7)](_0x563a0b[_0x11eccc(0x1b0)],_0x1ef1f7),document[_0x11eccc(0x1f4)+_0x11eccc(0x11b)](_0x563a0b[_0x11eccc(0x1c3)])[_0x11eccc(0x185)][_0x11eccc(0x203)]=_0x563a0b[_0x11eccc(0x16c)];try{let _0x23156b=await _0x563a0b[_0x11eccc(0x157)](_0x3913ee,_0x3c951f);_0x23156b[_0x11eccc(0x1bc)]()?await _0x563a0b[_0x11eccc(0xfc)](_0x2969be,_0x3c951f,{'entries':_0x563a0b[_0x11eccc(0x1ee)](_0x1b8817,{'name':_0x8c7df7,'fatherName':_0x464ddb,'bio':_0x592965,'birthday':_0xe1192,'imageUrl':_0x5c66f1,'processedHtml':_0x1ef1f7})}):await _0x563a0b[_0x11eccc(0xfc)](_0x23197c,_0x3c951f,{'entries':[{'name':_0x8c7df7,'fatherName':_0x464ddb,'bio':_0x592965,'birthday':_0xe1192,'imageUrl':_0x5c66f1,'processedHtml':_0x1ef1f7}]}),_0x563a0b[_0x11eccc(0x157)](alert,_0x563a0b[_0x11eccc(0x112)]),cropcomplete=!(-0x1c*0x5f+0x1*0x1839+-0x3*0x49c),_0x563a0b[_0x11eccc(0x108)](loadBirthdays);}catch(_0x17ac8e){console[_0x11eccc(0x1fe)](_0x563a0b[_0x11eccc(0xea)],_0x17ac8e);}}async function handleImageUpload(_0x502b71){const _0xec8a86=_0x2b52d1,_0x44d137={'IfJOc':_0xec8a86(0x13e)+_0xec8a86(0x132),'XjTXw':_0xec8a86(0x1bd),'Cecpo':_0xec8a86(0xe5),'ysMNS':_0xec8a86(0x11f)+_0xec8a86(0x16a)};let _0x591432=_0x502b71[_0xec8a86(0x1e4)][_0xec8a86(0x11e)][-0x5*-0x607+-0xfb9+-0xe6a];if(!_0x591432)return;let _0x19d3e6=new FileReader();_0x19d3e6[_0xec8a86(0x163)]=function(_0x32a26a){const _0x4b6acb=_0xec8a86;let _0x5bd5d2=document[_0x4b6acb(0x1f4)+_0x4b6acb(0x11b)](_0x44d137[_0x4b6acb(0x137)]);_0x5bd5d2[_0x4b6acb(0x163)]=function(){const _0x4cd759=_0x4b6acb;let _0x2cc026=document[_0x4cd759(0x1f4)+_0x4cd759(0x11b)](_0x44d137[_0x4cd759(0x138)]);_0x2cc026[_0x4cd759(0x185)][_0x4cd759(0x203)]=_0x44d137[_0x4cd759(0x186)],cropper&&cropper[_0x4cd759(0x1b7)](),(cropper=new Cropper(_0x5bd5d2,{'aspectRatio':0x1,'viewMode':0x3,'autoCropArea':0x1,'ready'(){const _0x5d3e49=_0x4cd759;this[_0x5d3e49(0x1bf)+'a']={'width':Math[_0x5d3e49(0x1e2)](this[_0x5d3e49(0x13d)+_0x5d3e49(0x1b8)][_0x5d3e49(0x1bb)],this[_0x5d3e49(0x13d)+_0x5d3e49(0x1b8)][_0x5d3e49(0x10d)]),'height':Math[_0x5d3e49(0x1e2)](this[_0x5d3e49(0x13d)+_0x5d3e49(0x1b8)][_0x5d3e49(0x1bb)],this[_0x5d3e49(0x13d)+_0x5d3e49(0x1b8)][_0x5d3e49(0x10d)])};}}))[_0x4cd759(0x110)+'e'](_0x44d137[_0x4cd759(0xee)]);},_0x5bd5d2[_0x4b6acb(0x145)]=_0x32a26a[_0x4b6acb(0x1e4)][_0x4b6acb(0x193)];},_0x19d3e6[_0xec8a86(0x1ad)+_0xec8a86(0xf5)](_0x591432);}async function confirmCrop(){const _0x263727=_0x2b52d1,_0x362b64={'OENtG':_0x263727(0x114),'chPjU':_0x263727(0x116),'bkWXh':_0x263727(0x13e)+_0x263727(0x132),'BRUez':_0x263727(0x133)};if(!cropper)return;let _0x272059=cropper[_0x263727(0x11c)+_0x263727(0x1f7)]({'width':0x200,'height':0x200,'fillColor':_0x362b64[_0x263727(0x196)]});cropResult=_0x272059[_0x263727(0xfb)](_0x362b64[_0x263727(0x1d8)],-0xb34+-0x1535*0x1+0x1*0x2069+0.9),document[_0x263727(0x1f4)+_0x263727(0x11b)](_0x362b64[_0x263727(0x195)])[_0x263727(0x185)][_0x263727(0x203)]=_0x362b64[_0x263727(0x188)];}async function loadBirthdays(){const _0x2572fc=_0x2b52d1,_0x1f806e={'XyoFE':function(_0x18e009,_0x57ae76){return _0x18e009+_0x57ae76;},'yUBQd':function(_0x2b5536,_0x18d85b){return _0x2b5536(_0x18d85b);},'RTuEo':function(_0x26aa05,_0x36c366,_0x3de263){return _0x26aa05(_0x36c366,_0x3de263);},'kXWAi':_0x2572fc(0x10a)+_0x2572fc(0xf4),'ETywD':function(_0x2ab289,_0x20d47b,_0x5518c7){return _0x2ab289(_0x20d47b,_0x5518c7);},'aApZV':_0x2572fc(0x164)+_0x2572fc(0xe3),'GfNJy':_0x2572fc(0x1cd)+'er','hpQnE':_0x2572fc(0x11a),'exwRA':function(_0x358d76){return _0x358d76();}};let _0x2f47f2=new Date(),_0x289a87=new Date(_0x2f47f2);_0x289a87[_0x2572fc(0x117)](_0x1f806e[_0x2572fc(0x1d3)](_0x2f47f2[_0x2572fc(0x16f)](),0xbd8*-0x1+0x746*0x1+0x493));let _0x36b12e=_0x1f806e[_0x2572fc(0x119)](formatDate,_0x2f47f2),_0x515fff=_0x1f806e[_0x2572fc(0x119)](formatDate,_0x289a87);await _0x1f806e[_0x2572fc(0x1ec)](displayBirthdays,_0x36b12e,_0x1f806e[_0x2572fc(0x177)]),await _0x1f806e[_0x2572fc(0x1fc)](displayBirthdays,_0x515fff,_0x1f806e[_0x2572fc(0x1b2)]),document[_0x2572fc(0x1f4)+_0x2572fc(0x11b)](_0x1f806e[_0x2572fc(0x15c)])[_0x2572fc(0x185)][_0x2572fc(0x203)]=_0x1f806e[_0x2572fc(0x205)],_0x1f806e[_0x2572fc(0x152)](loadAd);}async function displayBirthdays(_0x48aa08,_0x12083a){const _0x344c54=_0x2b52d1,_0x21862e={'DcRMp':function(_0x1a1b1a,_0xb9c07a,_0x46b898,_0x4f59e2){return _0x1a1b1a(_0xb9c07a,_0x46b898,_0x4f59e2);},'ilSml':function(_0x2abcef,_0x122d1f){return _0x2abcef(_0x122d1f);}};let _0x55fb5e=_0x21862e[_0x344c54(0x139)](_0xb432f,db,currentCollection,_0x48aa08),_0xecda78=await _0x21862e[_0x344c54(0x1a1)](_0x3913ee,_0x55fb5e),_0x41abb5=document[_0x344c54(0x1f4)+_0x344c54(0x11b)](_0x12083a);if(_0x41abb5[_0x344c54(0x131)]=_0x344c54(0x102)+_0x48aa08[_0x344c54(0x144)](/-/g,'/')+_0x344c54(0x17c),_0xecda78[_0x344c54(0x1bc)]()){let {entries:_0x389ea8}=_0xecda78[_0x344c54(0x1db)]();_0x389ea8[_0x344c54(0x18f)](_0x2ff05a=>{const _0xda3a41=_0x344c54;_0x41abb5[_0xda3a41(0x131)]+=_0x2ff05a[_0xda3a41(0x207)+_0xda3a41(0x1cc)];});}else _0x41abb5[_0x344c54(0x131)]+=_0x344c54(0x1ac)+_0x344c54(0xf2)+_0x48aa08+(_0x344c54(0x12e)+_0x344c54(0x18d)+_0x344c54(0x18c));}function formatDate(_0x482163){const _0x17b46a=_0x2b52d1;return _0x482163[_0x17b46a(0x175)+'g']()[_0x17b46a(0x15a)]('T')[0x24aa*-0x1+0x4b*0x35+0x1523][_0x17b46a(0x15a)]('-')[_0x17b46a(0xf0)](0x1ef1*0x1+0x146a+-0x335a)[_0x17b46a(0x129)]()[_0x17b46a(0x1ae)]('-');}function loadAd(){const _0x15fecd=_0x2b52d1,_0x11a730={'YLeBu':_0x15fecd(0xf3),'bMEfQ':_0x15fecd(0x159)+'d','yHTDj':_0x15fecd(0x179)+_0x15fecd(0x194),'gcHBx':_0x15fecd(0x1cd)+'er','SHBxd':_0x15fecd(0x1a4)+_0x15fecd(0x148),'RKtbv':function(_0x19ddb2,_0x434892){return _0x19ddb2&&_0x434892;},'rBiJQ':function(_0x22acdc,_0x32999c){return _0x22acdc<_0x32999c;},'UZmmh':function(_0xddd096,_0xfec9){return _0xddd096-_0xfec9;},'acYDl':function(_0x2f6dfb,_0x3d0f40,_0x32f074){return _0x2f6dfb(_0x3d0f40,_0x32f074);},'rszGT':function(_0x3d9b89,_0x5b6443,_0x323080,_0x43fdc2){return _0x3d9b89(_0x5b6443,_0x323080,_0x43fdc2);},'eADnS':_0x15fecd(0x143)};let _0x598dc7=document[_0x15fecd(0x1f4)+_0x15fecd(0x11b)](_0x11a730[_0x15fecd(0x13b)]);_0x598dc7[_0x15fecd(0x131)]=_0x11a730[_0x15fecd(0x1ed)];let _0x1468e6=localStorage[_0x15fecd(0x202)](_0x11a730[_0x15fecd(0x1e6)]),_0x137ae3=localStorage[_0x15fecd(0x202)](_0x11a730[_0x15fecd(0x100)]),_0x314555=Date[_0x15fecd(0x10f)]();_0x11a730[_0x15fecd(0x122)](_0x1468e6,_0x137ae3)&&_0x11a730[_0x15fecd(0x19f)](_0x11a730[_0x15fecd(0x12f)](_0x314555,_0x137ae3),0x2df1fa3+0x1ba*0x182dd+-0x54b535)&&(_0x598dc7[_0x15fecd(0x131)]=_0x1468e6),_0x11a730[_0x15fecd(0x14a)](_0x9981cb,_0x11a730[_0x15fecd(0x1d4)](_0xb432f,db,'ad',_0x11a730[_0x15fecd(0x1fa)]),_0x483731=>{const _0x199150=_0x15fecd;if(_0x483731[_0x199150(0x1bc)]()){let _0x356def=_0x483731[_0x199150(0x1db)]()[_0x199150(0x14c)]?.[_0x199150(0x1df)]();_0x356def?(_0x598dc7[_0x199150(0x131)]=_0x356def,localStorage[_0x199150(0x1b5)](_0x11a730[_0x199150(0x1e6)],_0x356def),localStorage[_0x199150(0x1b5)](_0x11a730[_0x199150(0x100)],_0x314555)):_0x598dc7[_0x199150(0x1ce)]=_0x11a730[_0x199150(0x10c)];}else _0x598dc7[_0x199150(0x1ce)]=_0x11a730[_0x199150(0x10c)];});}function _0x12ba(_0x3dfb0e,_0x2f09b5){const _0x58fe75=_0x40b1();return _0x12ba=function(_0x359f0f,_0x3b8700){_0x359f0f=_0x359f0f-(-0x86*0x1b+0x51c*-0x2+-0x39b*-0x7);let _0x59eb26=_0x58fe75[_0x359f0f];return _0x59eb26;},_0x12ba(_0x3dfb0e,_0x2f09b5);}document[_0x2b52d1(0x1f4)+_0x2b52d1(0x11b)](_0x2b52d1(0x14e))[_0x2b52d1(0x1aa)+_0x2b52d1(0x11d)](_0x2b52d1(0x17b),handleImageUpload),document[_0x2b52d1(0x1f4)+_0x2b52d1(0x11b)](_0x2b52d1(0x10e)+_0x2b52d1(0x12a))[_0x2b52d1(0x1aa)+_0x2b52d1(0x11d)](_0x2b52d1(0x1b3),confirmCrop),document[_0x2b52d1(0x1f4)+_0x2b52d1(0x11b)](_0x2b52d1(0x1e9)+_0x2b52d1(0x17f))[_0x2b52d1(0x1aa)+_0x2b52d1(0x11d)](_0x2b52d1(0x1b3),()=>{const _0x5a3f87=_0x2b52d1,_0x416c15={'omYZW':_0x5a3f87(0x13e)+_0x5a3f87(0x132),'qxcUi':_0x5a3f87(0x133)};document[_0x5a3f87(0x1f4)+_0x5a3f87(0x11b)](_0x416c15[_0x5a3f87(0xf6)])[_0x5a3f87(0x185)][_0x5a3f87(0x203)]=_0x416c15[_0x5a3f87(0x104)];});
+const LOG_API = 'https://log.alimad.co/api';
+const IMGBB_KEY = '0035f07969ad0ac29ef2ddb2829f12a9c034e4a7ee';
+const LIVE_EMBED_URL = 'https://live.alimad.co/embed?id=birthdaymad&app=birthdaymad';
+
+let currentChannel = 'birthdaymad:public';
+let cropper = null;
+let cropResult = '';
+let countdownInterval = null;
+
+// --- Date & Formatting Helpers ---
+
+function formatDate2str(ddMmYyyy) {
+  const [day, month, year] = ddMmYyyy.split('-').map(Number);
+  const suffix = (d) => {
+    if (d >= 11 && d <= 13) return 'th';
+    switch (d % 10) {
+      case 1: return 'st';
+      case 2: return 'nd';
+      case 3: return 'rd';
+      default: return 'th';
+    }
+  };
+  const months = [
+    'January', 'February', 'March', 'April', 'May', 'June',
+    'July', 'August', 'September', 'October', 'November', 'December'
+  ];
+  return `${day}${suffix(day)} ${months[month - 1]}, ${year}`;
+}
+
+function getNextOccurrence(yyyyMmDd) {
+  const [, m, d] = yyyyMmDd.split('-').map(Number);
+  const now = new Date();
+  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  
+  let target = new Date(now.getFullYear(), m - 1, d);
+  if (target < todayStart) {
+    target = new Date(now.getFullYear() + 1, m - 1, d);
+  }
+  const diffDays = Math.round((target - todayStart) / (1000 * 60 * 60 * 24));
+  return { target, diffDays };
+}
+
+function escapeHtml(str = '') {
+  return str.replace(/[&<>"']/g, (m) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[m]));
+}
+
+function renderCard(entry, badgeText = '') {
+  const displayDate = formatDate2str(entry.birthday.split('-').reverse().join('-'));
+  const fullName = `${escapeHtml(entry.name)} ${escapeHtml(entry.fatherName || '')}`.trim();
+  const badge = badgeText
+    ? `<span style="display:inline-block;background:#27ae60;color:#fff;padding:2px 8px;border-radius:12px;font-size:11px;margin-bottom:8px;">${badgeText}</span><br>`
+    : '';
+
+  return `
+    <div class="birthday-card">
+      ${badge}
+      <img src="${escapeHtml(entry.imageUrl)}" alt="Profile Image">
+      <p><strong>${fullName}</strong></p>
+      <p>${escapeHtml(entry.bio)}</p>
+      <p class="bdate">${displayDate}</p>
+    </div>
+  `;
+}
+
+// --- Dynamic UI Injection (Live Widget, Timer, Next Week) ---
+
+function injectExtraUI() {
+  const main = document.getElementById('main-content');
+  const h1 = main.querySelector('h1');
+
+  // 1. Live Counter Embed + Countdown Banner
+  if (!document.getElementById('live-and-timer-bar')) {
+    const bar = document.createElement('div');
+    bar.id = 'live-and-timer-bar';
+    bar.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:10px;margin:10px auto 20px;max-width:450px;';
+    bar.innerHTML = `
+      <iframe src="${LIVE_EMBED_URL}" style="border:none;height:36px;width:220px;border-radius:8px;background:#1e1e1e;" title="Live Users"></iframe>
+      <div id="birthday-countdown" style="display:none;background:#1e1e1e;border:1px solid #333;padding:12px 18px;border-radius:10px;width:100%;">
+        <div id="countdown-label" style="font-size:13px;color:#aaa;margin-bottom:4px;"></div>
+        <div id="countdown-clock" style="font-size:22px;font-weight:bold;color:#27ae60;font-family:monospace;"></div>
+      </div>
+    `;
+    h1.insertAdjacentElement('afterend', bar);
+  }
+
+  // 2. Upcoming Birthdays (Next 7 Days) Section
+  if (!document.getElementById('upcoming-birthdays')) {
+    const tomorrowDiv = document.getElementById('tomorrow-birthdays');
+    const heading = document.createElement('h2');
+    heading.textContent = 'Upcoming (Next 7 Days)';
+    const upcomingDiv = document.createElement('div');
+    upcomingDiv.id = 'upcoming-birthdays';
+    upcomingDiv.textContent = 'Loading...';
+
+    tomorrowDiv.insertAdjacentElement('afterend', heading);
+    heading.insertAdjacentElement('afterend', upcomingDiv);
+  }
+}
+
+function startCountdown(upcomingEntries) {
+  if (countdownInterval) clearInterval(countdownInterval);
+  const box = document.getElementById('birthday-countdown');
+  const labelEl = document.getElementById('countdown-label');
+  const clockEl = document.getElementById('countdown-clock');
+
+  // Find the closest future birthday (diffDays >= 1)
+  const future = upcomingEntries
+    .filter((e) => e.diffDays >= 1)
+    .sort((a, b) => a.target - b.target);
+
+  if (!future.length) {
+    box.style.display = 'none';
+    return;
+  }
+
+  const next = future[0];
+  box.style.display = 'block';
+  labelEl.textContent = `Next Birthday: ${next.name} (${next.diffDays === 1 ? 'Tomorrow' : `in ${next.diffDays} days`})`;
+
+  const tick = () => {
+    const diff = next.target - new Date();
+    if (diff <= 0) {
+      clockEl.textContent = '🎉 Happening Now!';
+      clearInterval(countdownInterval);
+      return;
+    }
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hrs = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0');
+    const mins = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0');
+    const secs = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    clockEl.textContent = days > 0 ? `${days}d ${hrs}h ${mins}m ${secs}s` : `${hrs}:${mins}:${secs}`;
+  };
+
+  tick();
+  countdownInterval = setInterval(tick, 1000);
+}
+
+// --- LogMad API Integration ---
+
+async function pushToLogMad(channel, payloadObj) {
+  const params = new URLSearchParams({
+    channel,
+    text: JSON.stringify(payloadObj),
+    status: 'OK'
+  });
+  const res = await fetch(`${LOG_API}/log?${params.toString()}`);
+  const data = await res.json();
+  if (data.status !== 1) throw new Error('LogMad write failed');
+  return data;
+}
+
+async function pullFromLogMad(channel) {
+  const params = new URLSearchParams({ channel });
+  const res = await fetch(`${LOG_API}/pull?${params.toString()}`);
+  const data = await res.json();
+  if (data.status !== 'success' || !Array.isArray(data.logs)) return [];
+
+  const parsed = [];
+  for (const log of data.logs) {
+    try {
+      const item = JSON.parse(log.text);
+      if (item && item.name && item.birthday) {
+        parsed.push(item);
+      }
+    } catch {
+      // Ignore malformed/non-JSON log entries in channel
+    }
+  }
+  return parsed;
+}
+
+// --- Load & Render Birthdays ---
+
+async function loadBirthdays() {
+  injectExtraUI();
+
+  const todayEl = document.getElementById('today-birthdays');
+  const tomorrowEl = document.getElementById('tomorrow-birthdays');
+  const upcomingEl = document.getElementById('upcoming-birthdays');
+
+  todayEl.innerHTML = 'Loading...';
+  tomorrowEl.innerHTML = 'Loading...';
+  upcomingEl.innerHTML = 'Loading...';
+
+  try {
+    const entries = await pullFromLogMad(currentChannel);
+    const enriched = entries.map((e) => ({
+      ...e,
+      ...getNextOccurrence(e.birthday)
+    }));
+
+    const todayList = enriched.filter((e) => e.diffDays === 0);
+    const tomorrowList = enriched.filter((e) => e.diffDays === 1);
+    const nextWeekList = enriched
+      .filter((e) => e.diffDays >= 2 && e.diffDays <= 7)
+      .sort((a, b) => a.diffDays - b.diffDays);
+
+    todayEl.innerHTML = todayList.length
+      ? todayList.map((e) => renderCard(e, '🎂 Today!')).join('')
+      : '<p>No birthdays today</p>';
+
+    tomorrowEl.innerHTML = tomorrowList.length
+      ? tomorrowList.map((e) => renderCard(e, 'Tomorrow')).join('')
+      : '<p>No birthdays tomorrow</p>';
+
+    upcomingEl.innerHTML = nextWeekList.length
+      ? nextWeekList.map((e) => renderCard(e, `In ${e.diffDays} days`)).join('')
+      : '<p>No birthdays coming up in the next 7 days</p>';
+
+    // Pass all entries within the next 7 days (including tomorrow) to the timer
+    startCountdown(enriched.filter((e) => e.diffDays >= 1 && e.diffDays <= 7));
+  } catch (err) {
+    console.error('Error loading birthdays:', err);
+    todayEl.innerHTML = '<p>Failed to load birthdays.</p>';
+    tomorrowEl.innerHTML = '';
+    upcomingEl.innerHTML = '';
+  }
+
+  document.getElementById('ad-container').style.display = 'flex';
+  loadAd();
+}
+
+async function loadAd() {
+  const adContainer = document.getElementById('ad-container');
+  adContainer.innerHTML = 'Loading ad...';
+  try {
+    const res = await fetch(`${LOG_API}/pull?channel=birthdaymad:ad`);
+    const data = await res.json();
+    const lastLog = data.logs?.[data.logs.length - 1]?.text?.trim();
+    if (lastLog) {
+      adContainer.innerHTML = lastLog;
+    } else {
+      adContainer.innerHTML = '<p>No ad available.</p>';
+    }
+  } catch {
+    adContainer.innerHTML = '<p>No ad available.</p>';
+  }
+}
+
+// --- Image Upload & Cropper ---
+
+async function uploadToImgBB(base64DataUrl) {
+  const formData = new FormData();
+  formData.append('image', base64DataUrl.split(',')[1]);
+  try {
+    const res = await fetch(`https://api.imgbb.com/1/upload?key=${IMGBB_KEY}`, {
+      method: 'POST',
+      body: formData
+    });
+    const json = await res.json();
+    return json.success ? json.data.url : null;
+  } catch (err) {
+    console.error('Upload failed:', err);
+    return null;
+  }
+}
+
+function handleImageUpload(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    const imgEl = document.getElementById('cropper-image');
+    imgEl.onload = () => {
+      document.getElementById('cropper-modal').style.display = 'block';
+      if (cropper) cropper.destroy();
+      cropper = new Cropper(imgEl, {
+        aspectRatio: 1,
+        viewMode: 3,
+        autoCropArea: 1,
+        ready() {
+          const minDim = Math.min(this.containerData.width, this.containerData.height);
+          this.cropBoxData = { width: minDim, height: minDim };
+        }
+      });
+      cropper.setDragMode('move');
+    };
+    imgEl.src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function confirmCrop(e) {
+  if (e) e.preventDefault();
+  if (!cropper) return;
+  const canvas = cropper.getCroppedCanvas({ width: 512, height: 512, fillColor: '#fff' });
+  cropResult = canvas.toDataURL('image/jpeg', 0.9);
+  document.getElementById('cropper-modal').style.display = 'none';
+}
+
+// --- Form Submission ---
+
+async function submitBirthday(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const fatherName = document.getElementById('father-name').value.trim();
+  const birthday = document.getElementById('birthday').value;
+  const bio = document.getElementById('bio').value.trim();
+
+  if (!name || !birthday || !bio) {
+    alert('Please fill out all the required fields!');
+    return;
+  }
+  if (!cropResult) {
+    alert('Please upload one image!');
+    return;
+  }
+
+  const submitBtn = e.target.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Uploading...';
+
+  try {
+    const imageUrl = await uploadToImgBB(cropResult);
+    if (!imageUrl) {
+      alert('Image upload failed. Please try again.');
+      return;
+    }
+
+    const entry = { name, fatherName, bio, birthday, imageUrl };
+    document.getElementById('pre-birthdays').innerHTML =
+      `<h2>Preview</h2><p>This is what your card may look like on your birthday</p>${renderCard(entry)}`;
+
+    await pushToLogMad(currentChannel, entry);
+
+    alert('Birthday submitted!');
+    document.getElementById('birthday-popup').style.display = 'none';
+    document.getElementById('birthday-form').reset();
+    cropResult = '';
+    await loadBirthdays();
+  } catch (err) {
+    console.error('Error submitting birthday:', err);
+    alert('Failed to submit birthday.');
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit';
+  }
+}
+
+// --- Event Listeners ---
+
+document.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(window.location.search);
+  const codeFromUrl = params.get('referrer') || params.get('code') || '';
+  document.getElementById('password-input').value = codeFromUrl;
+
+  document.getElementById('password-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const code = document.getElementById('password-input').value.trim().toLowerCase();
+    currentChannel = code ? `birthdaymad:${code}` : 'birthdaymad:public';
+
+    document.getElementById('password-screen').style.display = 'none';
+    document.getElementById('main-content').style.display = 'block';
+    loadBirthdays();
+  });
+
+  document.getElementById('add-birthday-btn').addEventListener('click', () => {
+    document.getElementById('birthday-popup').style.display = 'flex';
+  });
+
+  document.getElementById('close-popup').addEventListener('click', () => {
+    document.getElementById('birthday-popup').style.display = 'none';
+  });
+
+  document.getElementById('birthday-form').addEventListener('submit', submitBirthday);
+  document.getElementById('image').addEventListener('change', handleImageUpload);
+  document.getElementById('submit-crop-btn').addEventListener('click', confirmCrop);
+  document.getElementById('close-crop-btn').addEventListener('click', () => {
+    document.getElementById('cropper-modal').style.display = 'none';
+  });
+});
