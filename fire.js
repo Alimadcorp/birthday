@@ -114,9 +114,10 @@ async function load () {
   $('week-list').innerHTML = '<div class="empty">Loading...</div>'
 
   try {
-    const res = await fetch(`${API}/${encodeURIComponent(group)}`)
-    const data = await res.json()
-    if (!data.ok) throw new Error()
+    const res = await fetch(`${API}/${encodeURIComponent(group)}`);
+    const txt = await res.text();
+    const data = txt ? JSON.parse(txt) : {};
+    if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
 
     const list = data.list || []
     const today = list.filter(u => u.days === 0)
