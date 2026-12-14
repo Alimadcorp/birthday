@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-    <title>BirthdayMad</title>
+    <title>birthdaymad</title>
     <link rel="icon" href="https://img.itch.zone/aW1nLzE5NzkzNDEyLmpwZWc=/original/ACaNx8.jpeg">
-    <meta property="og:title" content="BirthdayMad">
-    <meta property="og:description" content="Discover and celebrate birthdays shared by friends and family! Add your birthday and see who shares your special day.">
+    <meta property="og:title" content="birthdaymad">
+    <meta property="og:description"
+        content="Discover and celebrate birthdays shared by friends and family! Add your birthday and see who shares your special day.">
     <meta property="og:image" content="https://img.itch.zone/aW1nLzE5NzkzNDEyLmpwZWc=/original/ACaNx8.jpeg">
     <meta property="og:url" content="https://birthday.alimad.co">
     <meta property="og:type" content="website">
-    <script src="tools.js"></script>
-    <script src="cropper.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Sour+Gummy:wght@600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="cropper.min.css">
-    <link href="font.css" rel="stylesheet">
+    <script src="cropper.min.js"></script>
     <style>
         :root {
             --bg-body: #1b1d22;
@@ -52,7 +54,8 @@
             margin: 0 auto;
         }
 
-        h1, h2 {
+        h1,
+        h2 {
             font-family: "Sour Gummy", inherit;
             color: var(--text);
         }
@@ -63,6 +66,16 @@
             margin: 8px 0 16px;
         }
 
+        .app-title span {
+            font-family: inherit;
+            color: var(--text);
+            transition: color .25s ease;
+        }
+
+        .app-title span.on {
+            color: var(--primary);
+        }
+
         h2 {
             font-size: 20px;
             margin: 24px 0 12px;
@@ -71,13 +84,16 @@
             justify-content: space-between;
         }
 
-        input, textarea, button {
+        input,
+        textarea,
+        button {
             font-size: 16px;
             border-radius: 12px;
             outline: none;
         }
 
-        input, textarea {
+        input,
+        textarea {
             width: 100%;
             background: var(--bg-body);
             color: var(--text);
@@ -87,7 +103,8 @@
             transition: border-color .15s;
         }
 
-        input:focus, textarea:focus {
+        input:focus,
+        textarea:focus {
             border-color: var(--primary);
         }
 
@@ -175,14 +192,6 @@
             align-items: center;
             gap: 10px;
             margin-bottom: 16px;
-        }
-
-        .status-box iframe {
-            border: 1px solid var(--border);
-            height: 36px;
-            width: 220px;
-            border-radius: 10px;
-            background: var(--bg-surface);
         }
 
         #timer-box {
@@ -387,18 +396,16 @@
         }
 
         .crop-wrap {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
+            position: relative;
+            width: 100%;
+            height: calc(100vh - 64px);
             background: #000;
+            overflow: hidden;
         }
 
         #crop-img {
-            max-width: 100%;
-            max-height: 80vh;
             display: block;
+            max-width: 100%;
         }
 
         #ad-box {
@@ -412,8 +419,8 @@
 <body>
     <div id="gate">
         <form id="gate-form">
-            <h1>BirthdayMad</h1>
-            <p>Enter a group name to view private birthdays, or leave blank for public.</p>
+            <h1 class="app-title">birthdaymad</h1>
+            <p>enter group name to view birthdays, leave blank for public.</p>
             <input id="group-in" placeholder="Group name (e.g. cs26)" maxlength="32" autocomplete="off">
             <button type="submit">Continue</button>
         </form>
@@ -424,10 +431,9 @@
             <span class="group-pill" id="group-tag">public</span>
             <button class="ghost-btn" id="switch-btn">Switch Group</button>
         </div>
-        <h1>BirthdayMad</h1>
+        <h1 class="app-title">birthdaymad</h1>
 
         <div class="status-box">
-            <iframe src="https://live.alimad.co/embed?id=birthdaymad&app=birthdaymad" title="Live Users"></iframe>
             <div id="timer-box">
                 <div id="timer-lbl"></div>
                 <div id="timer-val"></div>
@@ -452,14 +458,15 @@
     <div class="modal" id="add-modal">
         <form class="sheet" id="add-form">
             <h2>Add Your Birthday</h2>
-            <label>Name *<input id="f-name" placeholder="First name" maxlength="40" required></label>
-            <label>Surname<input id="f-last" placeholder="Last name" maxlength="40"></label>
+            <label>Name *<input id="f-name" placeholder="e.g. Akram Chauhdary" maxlength="40" required></label>
+            <label>Nickname<input id="f-last" placeholder="e.g. Ghug" maxlength="40"></label>
             <label>Birthday *<input type="date" id="f-date" required></label>
-            <label>Short Bio *<textarea id="f-bio" placeholder="A quick line about you" maxlength="200" required></textarea></label>
-            <label>Photo *<input type="file" id="f-img" accept="image/*"></label>
+            <label>Short Bio *<textarea id="f-bio" placeholder="A quick line about you" maxlength="200"
+                    required></textarea></label>
+            <label>Avatar<input type="file" id="f-img" accept="image/*"></label>
             <details>
                 <summary>Who can see this?</summary>
-                Only people in this exact group can see your birthday when it comes up within 7 days.
+                only le people in this group can see your birthday when it comes up within 7 days.
             </details>
             <div class="row-btns">
                 <button type="button" class="btn-danger" id="cancel-btn">Cancel</button>
