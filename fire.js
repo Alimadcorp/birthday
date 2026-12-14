@@ -1,6 +1,6 @@
 const API = 'https://api.alimad.co/birthday'
 const PING = 'https://live.alimad.co/ping?app=birthdaymad'
-const IMGBB = '0035f07969ad0ac29ef2ddb2829f12a9c034e4a7ee'
+const IMGBB = '5c5a088bf7baeb1743768ecf6274d163'
 const DEFAULT_IMG =
   'https://img.itch.zone/aW1nLzE5NzkzNDEyLmpwZWc=/original/ACaNx8.jpeg'
 
